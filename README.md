@@ -19,5 +19,5 @@ Aplikasi **KurirUMKM** adalah aplikasi desktop berbasis Java Swing untuk membant
 
 ## Pembagian Peran Tim
 
-- **Sofia (`sofiaarizky`)**: model data, implementasi struktur data, dan logika inti aplikasi.
+- **Sofia**: model data, implementasi struktur data, dan logika inti aplikasi.
 - **Vidya**: antarmuka Java Swing GUI, penyimpanan dan pembacaan CSV, serta integrasi alur aplikasi.
