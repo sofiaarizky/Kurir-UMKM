@@ -1,0 +1,6 @@
+idPesanan,sku,namaProduk,kategori,jumlah,hargaSatuan,tujuan,status
+ORD-001,MKN-001,Keripik Tempe Original,Makanan,2,15000,Perempatan Melati,DIKIRIM
+ORD-002,MNM-001,Kopi Susu Gula Aren,Minuman,1,18000,Kafe Mawar,DIKIRIM
+ORD-003,KUE-001,Brownies Panggang Cokelat,Kue & Roti,3,25000,Taman Anggrek,DIKIRIM
+ORD-004,FSH-001,Tote Bag Kanvas Polos,Fashion,1,45000,Kost Cendana,DIKIRIM
+ORD-005,PRL-001,Botol Minum Aluminium,Perlengkapan,2,30000,Gudang Utama,MENUNGGU
