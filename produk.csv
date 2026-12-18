@@ -1,0 +1,21 @@
+sku,nama,kategori,stok,harga
+MKN-001,Keripik Tempe Original,Makanan,25,15000
+MKN-002,Sambal Teri Kacang,Makanan,18,22000
+MKN-003,Abon Sapi Gurih,Makanan,14,35000
+MNM-001,Kopi Susu Gula Aren,Minuman,30,18000
+MNM-002,Teh Lemon Hangat,Minuman,20,10000
+MNM-003,Es Matcha Latte,Minuman,16,24000
+KUE-001,Brownies Kukus Coklat,Kue & Roti,12,28000
+KUE-002,Donat Kentang Gula Halus,Kue & Roti,24,12000
+KUE-003,Roti Sisir Mentega,Kue & Roti,15,16000
+FSH-001,Kaos Polos Katun,Fashion,15,55000
+FSH-002,Kemeja Linen Oversize,Fashion,10,95000
+FSH-003,Pashmina Ceruty Polos,Fashion,22,32000
+PRL-001,Botol Minum Stainless,Perlengkapan,14,65000
+PRL-002,Totebag Kanvas Polos,Perlengkapan,20,38000
+PRL-003,Kotak Makan Sekat,Perlengkapan,18,27000
+MKN-004,Kacang Mete Panggang,Makanan,16,42000
+MNM-004,Es Kopi Susu Coklat,Minuman,22,20000
+KUE-004,Bollen Pisang Coklat Keju,Kue & Roti,14,30000
+FSH-004,Cardigan Rajut Polos,Fashion,12,78000
+PRL-004,Tumbler Thermos Minimalis,Perlengkapan,19,52000
